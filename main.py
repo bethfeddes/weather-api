@@ -8,8 +8,9 @@ load_dotenv()
 
 def main():
     
-    print("Welcome to the Weather API!")
-    print("---------------------------")
+    print("-----------------------------------")
+    print("Welcome to the US City Weather App!")
+    print("-----------------------------------")
 
     # Prompt the user to select a temperature scale and return the corresponding API parameter.
     while True:
@@ -30,6 +31,7 @@ def main():
             break
 
         api = OWMApi(city, scale.units)
+        
         try:
             result = api.call_api()
             print(f" \n- Current weather in {result['city']} -")
